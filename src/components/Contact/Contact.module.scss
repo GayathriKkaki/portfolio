@@ -1,0 +1,15 @@
+.box {
+  max-width: 640px;
+
+  p {
+    font-size: 1.08rem;
+    color: var(--muted);
+  }
+}
+
+.actions {
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
