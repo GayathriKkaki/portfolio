@@ -201,7 +201,7 @@ export const experience: Job[] = [
     company: "Sustainability Economics",
     role: "Fullstack Tech Lead",
     start: "Sep 2026",
-    end: "Jan 2027",
+    end: "Present",
     points: [
       "Guided full-stack delivery across frontend and backend through architecture decisions, code reviews and sprint planning.",
       "Developed backend features in Node.js and responsive frontend features in React.js, Next.js and TypeScript.",
