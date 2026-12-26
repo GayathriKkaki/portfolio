@@ -10,7 +10,12 @@ export default function ProjectCard({ project }: { project: Project }) {
     <article className={`reveal ${styles.card} ${project.featured ? styles.featured : ""}`}>
       {project.image && (
         <div className={styles.thumb}>
-          <Image src={project.image} alt={`${project.title} screenshot`} fill sizes="(max-width: 720px) 100vw, 50vw" />
+          <Image
+            src={project.image}
+            alt={`${project.title} screenshot`}
+            fill
+            sizes={project.featured ? "(max-width: 1100px) 100vw, 1032px" : "(max-width: 720px) 100vw, 50vw"}
+          />
         </div>
       )}
       <div className={styles.body}>
