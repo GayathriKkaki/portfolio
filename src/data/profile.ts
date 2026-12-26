@@ -187,17 +187,28 @@ export const projects: Project[] = [
 export const experience: Job[] = [
   {
     company: "Sustainability Economics",
+    role: "Fullstack Tech Lead",
+    start: "Sep 2026",
+    end: "Jan 2027",
+    points: [
+      "Guided full-stack delivery across frontend and backend through architecture decisions, code reviews and sprint planning.",
+      "Developed backend features in Node.js and responsive frontend features in React.js, Next.js and TypeScript.",
+      "Delivered conversational AI interfaces and guided workflows of up to 12 steps in React.js and TypeScript, with role-based views, PDF reports and interactive charts covering 8,760 hours of data.",
+      "Monitored app health, latency and LLM behavior with DevOps using OpenTelemetry, Grafana and Langfuse.",
+      "Accelerated development by 1–2 days on a typical task using AI tools to debug complex issues, refactor legacy code, and write documentation and unit tests with Jest and React Testing Library.",
+    ],
+  },
+  {
+    company: "Sustainability Economics",
     role: "Lead Frontend Developer",
     start: "Mar 2024",
-    end: "Jan 2027",
+    end: "Aug 2026",
     points: [
       "Led a 5-member frontend team through code reviews, sprint planning, architecture decisions and hiring, partnering with design, backend and data colleagues to deliver features in Agile sprints.",
       "Structured complex application-wide state with Redux Toolkit, Context API and Custom Hooks for predictable data flow, integrating REST and GraphQL APIs, user login and real-time features with efficient querying and caching.",
-      "Delivered conversational AI interfaces and guided workflows of up to 12 steps in React.js and TypeScript, with role-based views, PDF reports and interactive charts covering 8,760 hours of data.",
       "Developed scalable, component-based React.js and TypeScript applications across 10+ projects, delivering 15+ interactive dashboards with Chart.js and Recharts, and maps of complex GeoJSON data in Mapbox GL JS and Leaflet.",
       "Built 30+ reusable, responsive, accessible React and TypeScript components from UI/UX designs within a design system using Ant Design and Radix UI, adopted across 3+ applications so teams don't rebuild the same interface.",
-      "Reduced page load times and improved SEO in Next.js with SSR, SSG, code splitting, lazy loading and memoization, and monitored app health, latency and LLM behavior with DevOps using Grafana, Langfuse and OpenTelemetry.",
-      "Accelerated development by 1–2 days on a typical task using AI tools to debug complex issues, refactor legacy code, and write documentation and unit tests with Jest and React Testing Library.",
+      "Reduced page load times and improved SEO in Next.js with SSR, SSG, code splitting, lazy loading and memoization.",
     ],
   },
   {
