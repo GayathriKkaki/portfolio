@@ -138,7 +138,7 @@ export const projects: Project[] = [
     title: "Frontend Projects",
     context: "Personal projects",
     summary:
-      "Thirteen projects in one Next.js app, including an admin dashboard, a GraphQL bookshop, a chat messenger, a map of India's power plants and notes that work offline. Choose “Continue as guest” to look around.",
+      "Thirteen projects in one Next.js app, including an admin dashboard, a GraphQL bookshop, a chat messenger, a map of India's power plants and notes that work offline.",
     tags: ["React", "Next.js", "TypeScript", "Redux Toolkit", "GraphQL", "Jest"],
     image: "/projects/frontend-projects.jpg",
     liveUrl: "https://gayathri-frontend-projects.vercel.app",
